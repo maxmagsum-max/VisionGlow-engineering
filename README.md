@@ -12,7 +12,7 @@ Our mission is to transform fragmented creative production into an intelligent, 
 
 Our research focuses on six core areas:
 
-- **Character Intelligence** — consistent AI-generated identities across images, videos, and camera angles.
+- **[Character Intelligence](research/character-intelligence.md)** — consistent AI-generated identities across images, videos, and camera angles.
 - **Product Fidelity** — preservation of cosmetic packaging, typography, colors, and visual identity.
 - **AI Orchestration** — intelligent coordination of generative models and creative workflows.
 - **Campaign Intelligence** — contextual understanding of brands, products, and marketing objectives.
