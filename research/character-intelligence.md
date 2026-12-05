@@ -7,7 +7,15 @@
 ## Research Objective
 
 Develop a reliable approach to preserving character identity across AI-generated images, videos, camera angles, lighting conditions, and expressions.
+## Experimental Results — V164
 
+| Reference | Identity ON | Identity OFF |
+| :---: | :---: | :---: |
+| ![Reference](V164_REF_side%20%281%29.jpg) | ![Identity ON](V164_ON%20%282%29.png) | ![Identity OFF](V164_OFF%20%282%29.png) |
+
+Preliminary visual comparison of side-profile generation with and without identity conditioning.
+
+Further quantitative evaluation is required to establish identity preservation performance.
 ## The Challenge
 
 Generative AI models can produce visually impressive results. However, maintaining the identity of the same character across multiple generations remains a significant engineering challenge.
